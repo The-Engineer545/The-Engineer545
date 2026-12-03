@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="194" viewBox="0 0 495 194" role="img" aria-labelledby="title">
+<title id="title">Most used languages in The-Engineer545's repositories</title>
+<style>
+  .title { font: 600 18px 'Segoe UI', Ubuntu, sans-serif; fill: #fe428e; }
+  .name { font: 400 13px 'Segoe UI', Ubuntu, sans-serif; fill: #a9fef7; }
+  .pct { font: 600 13px 'Segoe UI', Ubuntu, sans-serif; fill: #f8d847; }
+  .piece { transform-box: fill-box; transform-origin: left; transform: scaleX(0);
+            animation: grow 0.6s ease-out forwards; }
+  .item { opacity: 0; animation: show 0.4s ease-out forwards; }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes show { to { opacity: 1; } }
+</style>
+<rect width="495" height="194" rx="6" fill="#141321"/>
+<text x="25" y="38" class="title">Most used languages</text>
+<clipPath id="round"><rect x="25" y="62" width="445" height="10" rx="5"/></clipPath>
+<rect x="25" y="62" width="445" height="10" rx="5" fill="#2a2838"/>
+<g clip-path="url(#round)"><rect class="piece" style="animation-delay:0.00s" x="25.00" y="62" width="200.01" height="10" fill="#178600"/><rect class="piece" style="animation-delay:0.15s" x="225.01" y="62" width="109.89" height="10" fill="#e34c26"/><rect class="piece" style="animation-delay:0.30s" x="334.90" y="62" width="74.26" height="10" fill="#f1e05a"/><rect class="piece" style="animation-delay:0.45s" x="409.16" y="62" width="43.39" height="10" fill="#3178c6"/><rect class="piece" style="animation-delay:0.60s" x="452.55" y="62" width="17.13" height="10" fill="#f34b7d"/><rect class="piece" style="animation-delay:0.75s" x="469.68" y="62" width="0.32" height="10" fill="#555555"/></g>
+<g class="item" style="animation-delay:0.60s" transform="translate(25,100)"><circle cx="5" cy="-4" r="5" fill="#178600"/><text x="16" y="0" class="name">C#</text><text x="200" y="0" class="pct" text-anchor="end">44.9%</text></g><g class="item" style="animation-delay:0.72s" transform="translate(250,100)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text x="16" y="0" class="name">HTML</text><text x="200" y="0" class="pct" text-anchor="end">24.7%</text></g><g class="item" style="animation-delay:0.84s" transform="translate(25,128)"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text x="16" y="0" class="name">JavaScript</text><text x="200" y="0" class="pct" text-anchor="end">16.7%</text></g><g class="item" style="animation-delay:0.96s" transform="translate(250,128)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text x="16" y="0" class="name">TypeScript</text><text x="200" y="0" class="pct" text-anchor="end">9.8%</text></g><g class="item" style="animation-delay:1.08s" transform="translate(25,156)"><circle cx="5" cy="-4" r="5" fill="#f34b7d"/><text x="16" y="0" class="name">C++</text><text x="200" y="0" class="pct" text-anchor="end">3.8%</text></g><g class="item" style="animation-delay:1.20s" transform="translate(250,156)"><circle cx="5" cy="-4" r="5" fill="#555555"/><text x="16" y="0" class="name">C</text><text x="200" y="0" class="pct" text-anchor="end">0.1%</text></g>
+</svg>
